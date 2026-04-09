@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shivam Enterprises - Solar EPC Company</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  background: #0b3d2e;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  background: #145c43;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 40px;
+}
+
+.hero {
+  background: url('https://images.unsplash.com/photo-1509395176047-4a66953fd231') no-repeat center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.services {
+  background: #f4f4f4;
+}
+
+.footer {
+  background: #0b3d2e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Shivam Enterprises</h1>
+  <p>Solar EPC Solutions</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h2>Powering Your Future with Solar Energy</h2>
+  <p>Reliable | Efficient | Sustainable</p>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Shivam Enterprises is a trusted Solar EPC company providing end-to-end solar solutions including design, installation, and maintenance of solar power systems.
+  </p>
+</section>
+
+<section id="services" class="services">
+  <h2>Our Services</h2>
+  <ul>
+    <li>Solar Power Plant Installation</li>
+    <li>Rooftop Solar Solutions</li>
+    <li>Industrial & Commercial Solar EPC</li>
+    <li>Operation & Maintenance</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: your@email.com</p>
+  <p>Phone: +91-XXXXXXXXXX</p>
+</section>
+
+<div class="footer">
+  <p>© 2026 Shivam Enterprises | All Rights Reserved</p>
+</div>
+
+</body>
+</html>
